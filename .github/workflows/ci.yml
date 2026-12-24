@@ -147,7 +147,7 @@ jobs:
       - name: Coverage badge
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: python3 tools/coverage_badge.py "$(sed -n 's/^COVERAGE_TOTAL=//p' coverage.txt)" _site
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9  # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf  # v5.0.1
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         with:
           path: _site
@@ -210,7 +210,7 @@ jobs:
 
       # Template injection, over-broad tokens, unpinned actions, credential persistence …
       - name: zizmor
-        uses: zizmorcore/zizmor-action@cc914d7f3750a2d13d75c7f184a1060aa0e9d482  # v0.6.4
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1  # v0.9.2
         with:
           version: "1.30.1"
           persona: pedantic
